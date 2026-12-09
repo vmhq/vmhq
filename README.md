@@ -1,6 +1,6 @@
 # Hola 👋
 
-De Santiago de Chile. 
+CPO, CL 
 
 <!---
 vmhq/vmhq is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
